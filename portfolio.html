@@ -1,0 +1,792 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio demo website dan solusi digital BMPRSTY untuk berbagai jenis bisnis.">
+  <meta name="theme-color" content="#101010">
+
+  <title>Portfolio | BMPRSTY — Build Your Digital Presence</title>
+  <link rel="icon" type="image/png" href="assets/images/trans.png">
+  <link rel="apple-touch-icon" href="assets/images/trans.png">
+
+  <link rel="icon" type="image/png" href="assets/images/trans.png">
+  <link rel="apple-touch-icon" href="assets/images/trans.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <style>
+    /* PROJECT ACTIONS */
+    .project-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 16px;
+    }
+
+    .project-actions .text-link {
+      margin-top: 0;
+    }
+
+    .demo-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 10px 17px;
+      border-radius: 8px;
+      background: #f5d547;
+      color: #111;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .04em;
+      transition: .25s ease;
+    }
+
+    .demo-link:hover {
+      background: #fff;
+      color: #111;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(245, 213, 71, .18);
+    }
+
+    .demo-link span {
+      transition: transform .25s ease;
+    }
+
+    .demo-link:hover span {
+      transform: translate(3px, -3px);
+    }
+
+    .project-detail-btn {
+      cursor: pointer;
+    }
+
+    @media (max-width: 480px) {
+      .project-actions {
+        gap: 14px;
+      }
+
+      .demo-link {
+        padding: 10px 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main">Lewati ke konten</a>
+
+  <!-- NAVIGATION -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html" aria-label="BMPRSTY Home">
+        <img
+          src="assets/images/white-logo01.png"
+          alt="BMPRSTY - Build Your Digital Presence"
+          class="brand-logo"
+        >
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Buka menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html" aria-current="page">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a class="nav-cta" href="contact.html">
+          Let's Talk <span>↗</span>
+        </a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="page-hero portfolio-hero">
+      <div class="container">
+
+        <span class="eyebrow">SELECTED WORK / DEMO</span>
+
+        <h1>
+          Digital ideas,<br>
+          <span>visualized.</span>
+        </h1>
+
+        <p>
+          Jelajahi beberapa konsep website yang dirancang untuk
+          kebutuhan bisnis berbeda. Pilih kategori, cari project,
+          lihat detail, dan coba langsung demo websitenya.
+        </p>
+
+        <div class="portfolio-stats">
+          <div>
+            <strong>06</strong>
+            <span>Demo concepts</span>
+          </div>
+
+          <div>
+            <strong>04</strong>
+            <span>Business categories</span>
+          </div>
+
+          <div>
+            <strong>∞</strong>
+            <span>Room to build</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section section-border portfolio-section">
+      <div class="container">
+
+        <!-- SEARCH & FILTER -->
+        <div class="portfolio-toolbar" aria-label="Pencarian dan filter portfolio">
+
+          <label class="portfolio-search">
+            <span aria-hidden="true">⌕</span>
+
+            <input
+              id="portfolioSearch"
+              type="search"
+              placeholder="Cari project..."
+              aria-label="Cari project portfolio"
+            >
+
+            <kbd>SEARCH</kbd>
+          </label>
+
+          <div class="portfolio-filters" role="group" aria-label="Filter kategori">
+
+            <button class="filter-chip is-active"
+              type="button"
+              data-filter="all"
+              aria-pressed="true">
+              Semua <span>06</span>
+            </button>
+
+            <button class="filter-chip"
+              type="button"
+              data-filter="food"
+              aria-pressed="false">
+              Food & Beverage
+            </button>
+
+            <button class="filter-chip"
+              type="button"
+              data-filter="retail"
+              aria-pressed="false">
+              Retail
+            </button>
+
+            <button class="filter-chip"
+              type="button"
+              data-filter="service"
+              aria-pressed="false">
+              Local Service
+            </button>
+
+            <button class="filter-chip"
+              type="button"
+              data-filter="health"
+              aria-pressed="false">
+              Healthcare
+            </button>
+
+          </div>
+        </div>
+
+        <div class="portfolio-result-line">
+          <span id="portfolioCount" aria-live="polite">
+            Menampilkan 6 project
+          </span>
+          <span>DEMO CONCEPTS · 2026</span>
+        </div>
+
+        <!-- PROJECT GRID -->
+        <div class="portfolio-grid" id="portfolioGrid">
+
+          <!-- 01 KOPI LOCALO -->
+          <article class="portfolio-item reveal"
+            data-category="food"
+            data-search="kopi localo coffee shop cafe menu makanan minuman">
+
+            <button class="project-preview"
+              type="button"
+              data-project="kopi-localo"
+              aria-label="Lihat detail project Kopi Localo">
+
+              <img
+                src="assets/images/kopi-localo.png"
+                alt="Interior kedai kopi dengan suasana hangat"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">K<span>.</span> LOCALO</span>
+                <span class="preview-tag">01 / WEBSITE</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>COFFEE • COMMUNITY • CULTURE</small>
+                <strong>Good coffee.<br>Good moments.</strong>
+                <span class="preview-action">EXPLORE CONCEPT ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>kopilocalo.id</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">FOOD & BEVERAGE</span>
+                <h2>Kopi Localo</h2>
+                <p>
+                  Website kedai kopi dengan menu digital,
+                  cerita brand, dan informasi lokasi.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="kopi-localo">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://kopi-localo.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <!-- 02 RONA GOODS -->
+          <article class="portfolio-item reveal"
+            data-category="retail"
+            data-search="rona goods lifestyle retail product catalog fashion accessories">
+
+            <button class="project-preview preview-rona"
+              type="button"
+              data-project="rona-goods"
+              aria-label="Lihat detail project Rona Goods">
+
+              <img
+                src="assets/images/rona-goods.png"
+                alt="Koleksi fashion dan produk lifestyle"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">RONA GOODS</span>
+                <span class="preview-tag">02 / CATALOG</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>OBJECTS FOR EVERYDAY LIVING</small>
+                <strong>Find your<br>everyday favorite.</strong>
+                <span class="preview-action">DISCOVER MORE ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>ronagoods.store</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">LIFESTYLE & RETAIL</span>
+                <h2>Rona Goods</h2>
+                <p>
+                  Katalog brand lifestyle dengan visual produk,
+                  koleksi, dan informasi pembelian.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="rona-goods">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://rona-goods.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <!-- 03 CUTS & CO -->
+          <article class="portfolio-item reveal"
+            data-category="service"
+            data-search="cuts co barbershop barber haircut booking">
+
+            <button class="project-preview preview-barber"
+              type="button"
+              data-project="cuts-co"
+              aria-label="Lihat detail project CUTS & CO">
+
+              <img
+                src="assets/images/cuts-and-co.png"
+                alt="Interior barbershop modern"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">CUTS<span> & CO.</span></span>
+                <span class="preview-tag">03 / SERVICE</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>THE ART OF A GOOD CUT</small>
+                <strong>Own your<br>next look.</strong>
+                <span class="preview-action">BOOK YOUR SEAT ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>cutsandco.id</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">PERSONAL CARE</span>
+                <h2>CUTS & CO.</h2>
+                <p>
+                  Website barbershop dengan layanan, profil barber,
+                  dan alur booking WhatsApp.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="cuts-co">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://cut-and-co-tan.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <!-- 04 MOTION RENTAL -->
+          <article class="portfolio-item reveal"
+            data-category="service"
+            data-search="motion rental car rent vehicle booking transport">
+
+            <button class="project-preview preview-rental"
+              type="button"
+              data-project="motion-rental"
+              aria-label="Lihat detail project Motion Rental">
+
+              <img
+                src="assets/images/motion-rental.png"
+                alt="Mobil sport di jalan dengan latar pegunungan"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">MOTION<span> / RENTAL</span></span>
+                <span class="preview-tag">04 / RENTAL</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>DRIVE YOUR NEXT STORY</small>
+                <strong>Find your<br>way forward.</strong>
+                <span class="preview-action">FIND YOUR RIDE ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>motionrental.id</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">TRANSPORTATION</span>
+                <h2>Motion Rental</h2>
+                <p>
+                  Website rental kendaraan dengan katalog unit,
+                  filter, dan permintaan pemesanan.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="motion-rental">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://motion-rental.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <!-- 05 FRESHFOLD -->
+          <article class="portfolio-item reveal"
+            data-category="service"
+            data-search="freshfold laundry kiloan cuci pakaian pickup price calculator">
+
+            <button class="project-preview preview-laundry"
+              type="button"
+              data-project="freshfold"
+              aria-label="Lihat detail project FreshFold Laundry">
+
+              <img
+                src="assets/images/freshfold.png"
+                alt="Pakaian bersih tertata rapi di area laundry"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">freshfold<span>.</span></span>
+                <span class="preview-tag">05 / LOCAL SERVICE</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>CARE THAT FITS YOUR DAY</small>
+                <strong>Fresh clothes,<br>less worries.</strong>
+                <span class="preview-action">SCHEDULE PICKUP ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>freshfoldlaundry.id</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">LOCAL SERVICE</span>
+                <h2>FreshFold Laundry</h2>
+                <p>
+                  Website laundry dengan daftar layanan,
+                  kalkulator estimasi, dan form pickup.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="freshfold">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://freshfold-laundry-liard.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <!-- 06 SENYUM DENTAL -->
+          <article class="portfolio-item reveal"
+            data-category="health"
+            data-search="senyum dental klinik gigi dokter kesehatan dental appointment">
+
+            <button class="project-preview preview-dental"
+              type="button"
+              data-project="senyum-dental"
+              aria-label="Lihat detail project Senyum Dental">
+
+              <img
+                src="assets/images/senyum-dental.png"
+                alt="Ruang perawatan klinik gigi yang bersih dan modern"
+                loading="lazy"
+              >
+
+              <span class="preview-shade"></span>
+
+              <span class="preview-top">
+                <span class="preview-brand">SENYUM<span> DENTAL</span></span>
+                <span class="preview-tag">06 / HEALTHCARE</span>
+              </span>
+
+              <span class="preview-copy">
+                <small>YOUR SMILE, OUR PRIORITY</small>
+                <strong>Care for your<br>brightest smile.</strong>
+                <span class="preview-action">MEET YOUR DENTIST ↗</span>
+              </span>
+
+              <span class="preview-window">
+                <i></i><i></i><i></i>
+                <span>senyumdental.id</span>
+              </span>
+
+            </button>
+
+            <div class="portfolio-info">
+              <div>
+                <span class="eyebrow">HEALTHCARE</span>
+                <h2>Senyum Dental</h2>
+                <p>
+                  Website klinik gigi dengan layanan, profil dokter,
+                  dan informasi konsultasi.
+                </p>
+              </div>
+
+              <span class="demo-pill">DEMO PROJECT</span>
+            </div>
+
+            <div class="project-actions">
+              <button class="text-link project-detail-btn"
+                type="button"
+                data-project="senyum-dental">
+                Explore project <span>↗</span>
+              </button>
+
+              <a class="demo-link"
+                href="https://senyum-dental-nu.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer">
+                Lihat Demo <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECT DETAIL MODAL -->
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+
+      <div class="modal-backdrop" data-close-modal></div>
+
+      <section
+        class="modal-panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+        aria-describedby="modalDescription"
+      >
+
+        <button
+          class="modal-close"
+          type="button"
+          aria-label="Tutup detail project"
+          data-close-modal
+        >×</button>
+
+        <span class="eyebrow" id="modalCategory">
+          PROJECT OVERVIEW
+        </span>
+
+        <h2 id="modalTitle">Project title</h2>
+
+        <p id="modalDescription"></p>
+
+        <div class="modal-feature-wrap">
+          <strong>Fokus fitur</strong>
+          <ul id="modalFeatures"></ul>
+        </div>
+
+        <a class="btn btn-primary" href="contact.html">
+          Bangun project serupa <span>↗</span>
+        </a>
+
+        <span class="modal-note">
+          Konsep demo · Detail dapat disesuaikan dengan kebutuhan bisnis.
+        </span>
+
+      </section>
+    </div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+  <div class="container footer-main">
+
+    <!-- BRAND & LOGO -->
+    <div class="footer-brand">
+
+      <a class="footer-logo" href="index.html" aria-label="BMPRSTY Home">
+        <img
+          src="assets/images/white-logo01.png"
+          alt="BMPRSTY Logo"
+        >
+      </a>
+
+      <p>
+        Build Your Digital Presence.<br>
+        Solusi digital yang dirancang untuk membantu bisnis
+        berkembang melalui teknologi.
+      </p>
+
+      <!-- SOCIAL MEDIA -->
+    <div class="footer-social">
+      <strong>Connect with us</strong>
+
+      <div class="social-list">
+
+        <a href="https://www.instagram.com/bmprsty_/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a href="https://tiktok.com/@bmprsty_"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="TikTok"
+          title="TikTok">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/bimo-prasetyo-soleh-600579269"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+          title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/bimoprasetyosoleh"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+          title="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+      </div>
+    </div>
+
+    </div>
+
+    <!-- NAVIGATION -->
+    <div class="footer-links">
+      <strong>Explore</strong>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="footer-links">
+      <strong>Start a project</strong>
+
+      <a href="contact.html">Konsultasi project ↗</a>
+
+      <a href="https://wa.me/6285150762029"
+         target="_blank"
+         rel="noopener noreferrer">
+        WhatsApp ↗
+      </a>
+
+      <span>Yogyakarta, Indonesia</span>
+
+      <span class="footer-availability">
+        <i></i> Available for projects
+      </span>
+    </div>
+
+  </div>
+
+  <!-- COPYRIGHT -->
+  <div class="container footer-bottom">
+    <span>
+      © <span data-year></span> BMPRSTY.
+      All rights reserved.
+    </span>
+
+    <span>Independent Digital Studio</span>
+  </div>
+</footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/portfolio.js" defer></script>
+
+</body>
+</html>
