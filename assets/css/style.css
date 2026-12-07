@@ -9,9 +9,9 @@
   --text: #f4f2ed;
   --muted: #a4a19a;
   --border: rgba(255,255,255,.11);
-  --yellow: #f4c84b;
-  --red: #ed5a4f;
-  --green: #78b88a;
+  --yellow: #a4a19a;
+  --red: #f4f2ed;
+  --green: #a4a19a;
   --font-body: "DM Sans", sans-serif;
   --font-heading: "Space Grotesk", sans-serif;
   --container: 1160px;
@@ -45,7 +45,7 @@ img { display: block; max-width: 100%; }
 .btn { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 0 20px; border-radius: 5px; font-size: 12px; font-weight: 700; transition: transform .2s, background .2s, border-color .2s; }
 .btn:hover { transform: translateY(-2px); }
 .btn-primary { background: var(--yellow); color: #171717; border: 1px solid var(--yellow); }
-.btn-primary:hover { background: #ffda70; border-color: #ffda70; }
+.btn-primary:hover { background: #a4a19a; border-color: #a4a19a; }
 .btn-ghost, .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
 .btn-ghost:hover, .btn-outline:hover { border-color: var(--yellow); }
 .btn-full { width: 100%; }
@@ -114,7 +114,7 @@ img { display: block; max-width: 100%; }
 .page-hero p { max-width: 620px; color: var(--muted); font-size: 14px; line-height: 1.9; }
 .pricing-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; align-items: stretch; }
 .price-card { position: relative; padding: 30px 25px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); }
-.price-featured { border-color: rgba(244,200,75,.6); background: linear-gradient(180deg,#242117,#171717 35%); }
+.price-featured { border-color: rgba(165, 165, 165, 0.6); background: linear-gradient(180deg,#242117,#171717 35%); }
 .popular-label { position: absolute; top: 0; right: 20px; padding: 7px 10px; background: var(--yellow); color: #171717; font-size: 8px; font-weight: 800; letter-spacing: .1em; }
 .price-card h2 { margin: 25px 0 10px; font: 600 24px var(--font-heading); }
 .price-desc { min-height: 58px; color: var(--muted); font-size: 12px; line-height: 1.7; }
@@ -475,10 +475,10 @@ body.modal-open { overflow: hidden; }
 
 .social-list a:hover {
   color: #111;
-  background: #f5d547;
-  border-color: #f5d547;
+  background: #a4a19a;
+  border-color: #a4a19a;
   transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(245, 213, 71, .15);
+  box-shadow: 0 8px 20px rgba(164, 161, 154, .15);
 }
 
 .social-list a i {
@@ -521,7 +521,7 @@ body.modal-open { overflow: hidden; }
 }
 
 .footer-links a:hover {
-  color: #f5d547;
+  color: #a4a19a;
 }
 
 /* AVAILABILITY STATUS */
